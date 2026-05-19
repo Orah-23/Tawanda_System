@@ -1,0 +1,159 @@
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\DBLogin.mdf
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\DBLogin_log.ldf
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Tawanda System.exe.config
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Tawanda System.exe
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Tawanda System.pdb
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda System.csproj.AssemblyReference.cache
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda_System.Form1.resources
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda_System.Properties.Resources.resources
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda System.csproj.GenerateResource.cache
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda System.csproj.CoreCompileInputs.cache
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda System.exe
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda System.pdb
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\DBTawanda.mdf
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\DBTawanda_log.ldf
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda_System.TawandaForm.resources
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\RdlCompile.cache
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\RdlCompile.compiled
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\EnvDTE.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\stdole.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\Microsoft.MSXML.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda System.csproj.CopyComplete
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda_System.ChildrenReportForm.resources
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda_System.DonationDetailReportForm.resources
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda_System.DonationReportForm.resources
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda_System.DonationTypeReportForm.resources
+D:\CMPG 223 Final Project\GUI\Tawanda System\obj\Debug\Tawanda_System.SponsorReportForm.resources
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\DBLogin.mdf
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\DBLogin_log.ldf
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\DBTawanda.mdf
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\DBTawanda_log.ldf
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Tawanda System.exe.config
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Tawanda System.exe
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Tawanda System.pdb
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\EnvDTE.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\Microsoft.MSXML.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda System.csproj.AssemblyReference.cache
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda_System.ChildrenReportForm.resources
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda_System.DonationDetailReportForm.resources
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda_System.DonationReportForm.resources
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda_System.DonationTypeReportForm.resources
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda_System.Form1.resources
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda_System.SponsorReportForm.resources
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda_System.TawandaForm.resources
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda_System.Properties.Resources.resources
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda System.csproj.GenerateResource.cache
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda System.csproj.CoreCompileInputs.cache
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda .6AD46FCD.Up2Date
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda System.exe
+C:\Dev\Tawanda_System\GUI\Tawanda System\obj\Debug\Tawanda System.pdb
